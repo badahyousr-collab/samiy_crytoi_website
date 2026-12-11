@@ -77,7 +77,7 @@ let trackIndex=0,wantsMusic=true,playRequest=0;
 music.volume=Number($('volume').value);
 function showTrack(){trackName.textContent='♪ '+(trackIndex+1)+'/'+tracks.length+' — '+tracks[trackIndex].title}
 function syncAudio(){soundToggle.textContent=music.paused?'▶ Включить музыку':'■ Выключить музыку';audioState.textContent=music.paused?'Пауза':'В эфире!'}
-async function playMusic(){const request=++playRequest;try{await music.play();if(request===playRequest)syncAudio()}catch(err){if(request!==playRequest)return;audioState.textContent=music.error?'Трек недоступен':'Нажми, чтобы включить звук';soundToggle.textContent='▶ Включить музыку'}}
+async function playMusic(){const request=++playRequest;try{await music.play();if(request===playRequest)syncAudio()}catch(err){if(request!==playRequest)return;audioState.textContent=music.error?'Трек недоступен':'Ожидание разрешения звука…';soundToggle.textContent='▶ Включить музыку'}}
 function selectTrack(index){playRequest++;trackIndex=(index+tracks.length)%tracks.length;music.src='assets/'+encodeURIComponent(tracks[trackIndex].file);showTrack();music.load();if(wantsMusic)playMusic();else syncAudio()}
 music.addEventListener('playing',syncAudio);music.addEventListener('pause',syncAudio);
 music.addEventListener('ended',()=>{if(wantsMusic)selectTrack(trackIndex+1)});
@@ -86,7 +86,13 @@ soundToggle.addEventListener('click',()=>{if(music.paused){wantsMusic=true;playM
 $('prevTrack').addEventListener('click',()=>{selectTrack(trackIndex-1)});
 $('nextTrack').addEventListener('click',()=>{selectTrack(trackIndex+1)});
 $('volume').addEventListener('input',()=>{music.volume=Number($('volume').value)});
-document.addEventListener('pointerdown',e=>{if(wantsMusic&&music.paused&&!e.target.closest('.sound button'))playMusic()},{once:true});
+// Try audible autoplay immediately. If the browser requires activation,
+// resume on the first permitted interaction anywhere outside player buttons.
+function tryAutoplay(e){if(!wantsMusic||!music.paused||music.error)return;if(e?.target?.closest?.('.sound button'))return;playMusic()}
+for(const event of ['pointerdown','pointerup','click','touchend','keydown'])document.addEventListener(event,tryAutoplay,{passive:true,capture:true});
+music.addEventListener('canplay',()=>tryAutoplay());
+window.addEventListener('pageshow',()=>tryAutoplay());
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)tryAutoplay()});
 showTrack();playMusic();
 document.querySelectorAll('.videos video').forEach(v=>{v.muted=true;v.play().catch(()=>{});v.addEventListener('error',()=>{v.style.visibility='hidden'})});
 const MODS_URL='downloads/mods.zip';const download=$('download'),downloadState=$('downloadState');
