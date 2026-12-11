@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>!!! СВИНЬИ НА ПРЕПАРАТАХ !!! — Minecraft</title>
+<meta name="theme-color" content="#66ff00">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#09005e;font:16px "Comic Sans MS","Trebuchet MS",Arial,sans-serif;background:#19102f;background-image:repeating-conic-gradient(#4b006e 0% 25%,#151023 0% 50%);background-size:32px 32px}
+.videos{position:fixed;inset:0;display:flex;z-index:-1;pointer-events:none;overflow:hidden}.videos video{width:50%;height:100%;object-fit:fill;flex-shrink:0;background:transparent}.videos video+video{transform:scaleX(-1)}
+.wrap{width:min(920px,94%);margin:14px auto 26px;position:relative;z-index:1}
+header{background:#75ff00;border:7px ridge #ffec00;box-shadow:9px 10px 0 #000b,0 0 0 3px #f500e8;padding:8px 10px 0}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:145px}.logo{flex:0 0 150px;text-align:center;background:radial-gradient(ellipse,#fff5a2,#ff4bb6 55%,#6b00ff);border:4px ridge #fffc00;border-radius:50%;padding:10px 4px;color:#ff0;font-weight:900;font-style:italic;text-shadow:2px 2px #ad0057}
+.pig{display:block;width:94px;height:76px;margin:auto;image-rendering:pixelated}.welcome{text-align:center;flex:1;min-width:0}.welcome strong{font:900 clamp(31px,5.5vw,63px)/1 Impact,"Arial Black",sans-serif;letter-spacing:1px;color:#7a00ae;text-shadow:3px 3px #ff0,6px 5px #09005e;display:block;transform:rotate(-4deg);margin:0 0 12px}.welcome b{color:#f90000;font-size:19px;font-style:italic}
+.burst{flex:0 0 185px;aspect-ratio:1.55;background:#ff005a;clip-path:polygon(50% 0,60% 19%,83% 3%,81% 29%,100% 36%,84% 49%,100% 77%,73% 71%,72% 100%,50% 83%,29% 99%,26% 74%,0 85%,15% 56%,0 33%,27% 32%,20% 5%,43% 18%);display:grid;place-items:center;transform:rotate(8deg);filter:drop-shadow(3px 3px 0 #000)}.burst span{font:bold 19px/1.05 Impact,Arial,sans-serif;text-align:center;color:#fff;text-shadow:2px 2px #150060;padding:20px}
+.ticker{overflow:hidden;white-space:nowrap;background:#000066;color:#ffff00;border:3px inset #c0c0c0;font:bold italic 17px Arial;padding:7px 0}.ticker span{display:inline-block;padding-left:100%;animation:marquee 21s linear infinite}@keyframes marquee{to{transform:translateX(-100%)}}
+.nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;padding:8px;background:linear-gradient(#ffabfb,#d999ff)}.nav a,.oldbtn{display:inline-block;background:linear-gradient(#fff,#e3e3e3 48%,#aaa 49%,#eee);border:3px outset #ddd;color:#000080;padding:6px 12px;font:bold 14px Arial;text-decoration:underline;cursor:pointer;text-align:center}.nav a:active,.oldbtn:active{border-style:inset}
+main{margin:15px 0 0;background:#e7d2fc;border:6px ridge #fa5df9;box-shadow:10px 10px 0 #000b,0 0 0 2px #ff0}
+.timerbox{text-align:center;background:repeating-linear-gradient(45deg,#ffeb00 0 16px,#fffc90 16px 32px);border-bottom:5px ridge #f70000;padding:12px 8px;color:#cf0000}.timerbox h2{margin:0;font:900 italic 25px Impact,Arial,sans-serif;letter-spacing:1px}.timerbox p{margin:3px;font-weight:bold}.timer{display:inline-block;min-width:260px;background:#000;color:#50ff00;font:900 48px/1.1 "Courier New",monospace;border:5px inset #aaa;padding:4px 12px;text-shadow:0 0 8px #42ff00;letter-spacing:3px}.timerbox small{display:block;color:#502000;font:11px Arial;margin-top:4px}
+.hero{text-align:center;background:linear-gradient(100deg,#a8ff79,#ffff8b 40%,#ffb1e6 75%,#c9b0ff);padding:16px 10px 20px;border-bottom:5px ridge #00beff}.hero .kicker{color:#ff003d;font-weight:900;font-size:15px;text-decoration:underline}.hero h1{font:900 clamp(35px,6.6vw,75px)/.95 Impact,"Arial Black",Arial,sans-serif;color:#ff41b8;-webkit-text-stroke:1px #510064;text-shadow:3px 3px #fff,6px 6px #480062;letter-spacing:1px;margin:12px 0 17px;transform:rotate(-2deg)}.subtitle{font:bold italic 19px Georgia,serif;color:#0000d1;margin:0 0 13px}.ipbox{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;background:#000080;padding:7px;border:4px ridge #ff0;color:#fff}.ipbox label{color:#ff0;font:bold 14px Arial}.ipbox input{max-width:100%;width:240px;background:#ffffd4;border:3px inset silver;color:#000;font:bold 19px "Courier New",monospace;padding:6px;text-align:center}.copy-msg{min-height:18px;font: bold 13px Arial;color:#000080;margin-top:6px}
+.bar{margin:0;padding:7px 10px;background:linear-gradient(90deg,#f000ba,#ff69f5,#8b00ff);border-block:3px ridge #ff0;color:#fff;font:900 italic 24px Impact,Arial,sans-serif;text-shadow:2px 2px #320050;text-align:center}
+.content{padding:10px;background:linear-gradient(90deg,#b7b0ff,#fafaff,#e0beff)}.lead{font:bold italic 21px Georgia,serif;text-align:center;color:#0000b5;margin:5px 0 13px}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.feature{padding:10px 10px 10px 68px;min-height:103px;position:relative;border:4px ridge #f6e900;background:#caffbe;color:#161161}.feature:nth-child(2){background:#ffc9f7;border-color:#ff5f89}.feature:nth-child(3){background:#c9e6ff;border-color:#44acff}.feature:nth-child(4){background:#fff69b;border-color:#ff9b00}.feature .symbol{position:absolute;left:8px;top:10px;font-size:41px;line-height:1}.feature h3{margin:0 0 5px;font:900 italic 21px Impact,Arial,sans-serif;color:#9c0057}.feature p{margin:0;font:bold 14px/1.35 Arial,sans-serif}
+.feature .tag{font:bold 11px Arial;background:#ff0037;color:#fff;padding:1px 5px;vertical-align:middle}.disclaimer{text-align:center;font:12px Arial;color:#3b255b;margin:10px 0 2px}
+.download{padding:16px 10px;text-align:center;background:linear-gradient(#c7ff00,#edffab);border-bottom:4px ridge #f00}.download p{margin:0 0 10px;font-weight:bold}.download-link{display:inline-block;max-width:100%;border:5px outset #ffc900;padding:12px 20px;background:linear-gradient(#fff36e,#ffb000 48%,#ff7600 49%,#ffdb00);color:#bf0000;text-decoration:underline;font:900 italic 22px Impact,Arial,sans-serif;cursor:pointer;box-shadow:3px 3px #550000}.download-link:active{border-style:inset}.download small{display:block;margin:10px 0 0;font:12px Arial}.status{min-height:17px;font:bold 13px Arial;color:#a00000;margin:7px 0 0}
+footer{padding:8px;text-align:center;background:#000080;color:#ffff00;border:4px ridge #ccc;font:12px "Courier New",monospace}footer p{margin:6px 0}.badges{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}.badge{width:88px;height:31px;border:2px outset #ccc;display:grid;place-items:center;background:linear-gradient(#fff,#aeceff);color:#000080;font:bold 9px Arial;text-align:center}.badge:nth-child(2){background:#000;color:#64ff00}.badge:nth-child(3){background:#ff00ae;color:#fff}.badge:nth-child(4){background:#ff0;color:#c00}
+.sound{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;background:#dadada;border:3px outset #fff;padding:5px;color:#000;font:12px Arial}.sound button{padding:4px 8px}.sound input{width:75px}.sound #audioState{font-weight:bold;max-width:240px}
+@media(max-width:620px){.wrap{width:96%;margin-top:7px}.header-row{min-height:115px;gap:4px}.logo{flex-basis:78px;font-size:10px}.pig{width:55px;height:45px}.burst{flex-basis:85px}.burst span{font-size:10px;padding:8px}.welcome b{font-size:12px}.features{grid-template-columns:1fr}.timer{min-width:0;font-size:38px}.hero h1{letter-spacing:0}.ipbox{max-width:100%}.ipbox input{width:215px}.bar{font-size:19px}.nav a{font-size:12px;padding:5px}.content{padding:6px}}
+@media(prefers-reduced-motion:reduce){.ticker span{animation:none;padding-left:0}}
+</style>
+</head>
+<body>
+<div class="videos" aria-hidden="true"><video src="assets/background.mp4" autoplay loop muted playsinline preload="auto"></video><video src="assets/background.mp4" autoplay loop muted playsinline preload="auto"></video></div>
+<div class="wrap">
+<header id="top">
+<div class="header-row">
+<div class="logo"><svg class="pig" viewBox="0 0 100 80" role="img" aria-label="Пиксельная свинья" shape-rendering="crispEdges"><path fill="#240e32" d="M8 16h20V6h17v14h15V6h17v10h15v55H8z"/><path fill="#f697af" d="M13 21h20V11h7v14h25V11h7v10h15v45H13z"/><path fill="#ffd0db" d="M13 21h74v10H13z"/><path fill="#a43e65" d="M13 60h74v6H13z"/><path fill="#fff" d="M20 33h18v13H20zm42 0h18v13H62z"/><path fill="#171020" d="M30 33h8v13h-8zm32 0h8v13h-8z"/><path fill="#e96a97" d="M32 46h36v16H32z"/><path fill="#6a244b" d="M38 50h6v7h-6zm18 0h6v7h-6z"/></svg>МЕГА СЕРВЕР<br>СВИНЬИ.NET</div>
+<div class="welcome"><strong>WELCOME!!!</strong><b>САМЫЙ КРИВОЙ СЕРВЕР ИНТЕРНЕТА!</b></div>
+<div class="burst"><span>ВНИМАНИЕ!!!<br>НОВЫЙ МИР<br>БЕЗ ГАРАНТИЙ!</span></div>
+</div>
+<div class="ticker"><span>★ СРОЧНАЯ НОВОСТЬ!!! ★ СВИНЬИ ВЫШЛИ В ИНТЕРНЕТ ★ КРИПЕРЫ В ПАНИКЕ ★ МАЙНКРАФТ УЖЕ НЕ БУДЕТ ПРЕЖНИМ ★</span></div>
+<nav class="nav" aria-label="Навигация"><a href="#top">ГЛАВНАЯ</a><a href="#join">IP СЕРВЕРА</a><a href="#about">ЧТО ЗА БРЕД?</a><a href="#mods">СКАЧАТЬ МОДЫ</a></nav>
+<div class="sound"><b>♫ RADIO СВИНЬЯ FM</b><button class="oldbtn" id="soundToggle" type="button">▶ Включить музыку</button><label for="volume">Громкость</label><input id="volume" type="range" min="0" max="1" step=".05" value=".45"><span id="audioState" aria-live="polite">Загрузка...</span></div>
+</header>
+<main>
+<section class="timerbox"><h2>!!! УСПЕЙ ПОЙМАТЬ КАЙФ !!!</h2><p>До закрытия кайфа осталось:</p><output class="timer" id="timer" aria-label="Обратный отсчёт">00:23:17</output><small>Шуточный таймер. Сервер не закрывается по его окончании.</small></section>
+<section class="hero" id="join"><div class="kicker">★ ОФИЦИАЛЬНАЯ СТРАНИЦА НЕОФИЦИАЛЬНОГО БЕЗУМИЯ ★</div><h1>СВИНЬИ НА<br>ПРЕПАРАТАХ</h1><p class="subtitle">ТЫ ЗАШЁЛ ПОСТРОИТЬ ДОМ. МИР ЗАШЁЛ ПОРЖАТЬ.</p><div class="ipbox"><label for="ip">IP СЕРВЕРА →</label><input id="ip" readonly value="100.85.102.49:25565"><button id="copy" class="oldbtn" type="button">КОПИРОВАТЬ!</button></div><div class="copy-msg" id="copyState" role="status"></div></section>
+<section id="about"><h2 class="bar">ЧТО У НАС ТВОРИТСЯ???</h2><div class="content"><p class="lead">Думал, это очередной скучный сервер? А вот и НЕТ!!! Обычное выживание, только здесь сама игра временами теряет рассудок.</p><div class="features">
+<article class="feature"><span class="symbol" aria-hidden="true">⛏</span><h3>ВЫЖИВАНИЕ 3000</h3><p>Строй, копай, выращивай картошку и выполняй квесты. Обычный Minecraft, пока не случится что-нибудь совершенно не обычное.</p></article>
+<article class="feature"><span class="symbol" aria-hidden="true">🤖</span><h3>ИИ СЛЕДИТ ЗА МИРОМ <span class="tag">NEW!</span></h3><p>Локальная нейросеть устраивает неожиданные игровые события прямо во время выживания. Сценарий никто не знает заранее!</p></article>
+<article class="feature"><span class="symbol" aria-hidden="true">🧱</span><h3>МОДЫ ИЗ ПОДВАЛА</h3><p>Нестандартные предметы и механики, в том числе игровые изображения сигарет, пива и снюса. Всё происходит исключительно в Minecraft.</p></article>
+<article class="feature"><span class="symbol" aria-hidden="true">🎰</span><h3>КАЗИНО ИЗ КУБИКОВ</h3><p>Декоративные игровые слоты и внутриигровые механики. Не настоящее казино: никаких инструкций по ставкам или реальным азартным играм.</p></article>
+</div><p class="disclaimer">Все перечисленные механики — вымышленные элементы игры, не рекомендации для реальной жизни.</p></div></section>
+<section id="mods"><h2 class="bar">ВНИЗУ ЛЕЖИТ ТО САМОЕ!!!</h2><div class="download"><p>Для входа понадобится сборка модов. Без неё кубики не сойдутся!</p><button class="download-link" id="download" type="button">▼ СКАЧАТЬ МОДЫ (.ZIP) ▼</button><p class="status" id="downloadState" role="status">Архив пока не загружен.</p><small>Скачивание напрямую с сайта после добавления сборки.</small></div></section>
+<footer><div class="badges"><span class="badge">BEST VIEWED IN<br>INTERNET EXPLORER*</span><span class="badge">HTML<br>POWERED</span><span class="badge">100%<br>СВИНЬЯ</span><span class="badge">СДЕЛАНО<br>В ПОДВАЛЕ</span></div><p>© СВИНЬИ НА ПРЕПАРАТАХ • ВСЕ КУБИКИ НА МЕСТЕ</p><p>* шутка, работает в современных браузерах • <a href="#top" style="color:#fff">НАВЕРХ ↑</a></p></footer>
+</main>
+</div>
+<audio id="music" src="assets/music.aac" autoplay loop preload="auto"></audio>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const duration=23*60+17, started=performance.now();
+function renderTimer(){const n=duration-Math.floor((performance.now()-started)/1000)%(duration+1);$('timer').textContent='00:'+String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+renderTimer();setInterval(renderTimer,100);document.addEventListener('visibilitychange',renderTimer);
+$('copy').addEventListener('click',async()=>{const ip=$('ip');try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(ip.value);$('copyState').textContent='IP СКОПИРОВАН!!!'}catch{ip.focus();ip.select();try{if(!document.execCommand('copy'))throw Error();$('copyState').textContent='IP СКОПИРОВАН!!!'}catch{$('copyState').textContent='Нажми Ctrl+C, чтобы скопировать IP.'}}});
+const music=$('music'),soundToggle=$('soundToggle'),audioState=$('audioState');music.volume=Number($('volume').value);
+function syncAudio(){soundToggle.textContent=music.paused?'▶ Включить музыку':'■ Выключить музыку';audioState.textContent=music.paused?'Пауза':'В эфире!'}
+async function playMusic(){try{await music.play();syncAudio()}catch{audioState.textContent=music.error?'Аудиофайл не загружен':'Нажми, чтобы включить звук';soundToggle.textContent='▶ Включить музыку'}}
+let wantsMusic=true;music.addEventListener('playing',syncAudio);music.addEventListener('pause',syncAudio);music.addEventListener('error',()=>{audioState.textContent='Аудиофайл не загружен'});
+soundToggle.addEventListener('click',()=>{if(music.paused){wantsMusic=true;playMusic()}else{wantsMusic=false;music.pause()}});
+$('volume').addEventListener('input',()=>{music.volume=Number($('volume').value)});
+document.addEventListener('pointerdown',e=>{if(wantsMusic&&music.paused&&!e.target.closest('#soundToggle'))playMusic()},{once:true});
+playMusic();
+document.querySelectorAll('.videos video').forEach(v=>{v.muted=true;v.play().catch(()=>{});v.addEventListener('error',()=>{v.style.visibility='hidden'})});
+const MODS_URL='downloads/mods.zip';const download=$('download'),downloadState=$('downloadState');
+async function modsAvailable(){if(location.protocol==='file:')return false;try{const r=await fetch(MODS_URL,{method:'HEAD',cache:'no-store'});return r.ok&&!((r.headers.get('content-type')||'').includes('text/html'))}catch{return false}}
+modsAvailable().then(ok=>{if(ok)downloadState.textContent='Архив готов к скачиванию!'});
+download.addEventListener('click',async()=>{download.disabled=true;downloadState.textContent='Проверяем архив...';try{if(await modsAvailable()){const a=document.createElement('a');a.href=MODS_URL;a.download='mods.zip';document.body.append(a);a.click();a.remove();downloadState.textContent='Скачивание начато.'}else{downloadState.textContent='Архив ещё не загружен. Сборка появится позже.'}}finally{download.disabled=false}});
+</script>
+</body></html>
